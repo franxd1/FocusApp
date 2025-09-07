@@ -1,0 +1,131 @@
+:root {
+    --CorFundo: #f8f8f8;
+    --CorFundo-Claro: #ffffff;
+    --texto: #333333;
+    --verde: #4caf50;
+    --verde-escuro: #388e3c;
+    --border-radius: 10px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "inter", sans-serif;
+    color: var(--texto);
+    background-color: var(--CorFundo);
+}
+
+header {
+    background-color: var(--texto);
+    color: var(--CorFundo);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px;
+}
+
+footer {
+    text-align: center;
+    font-size: 14px;
+    padding: 30px;
+}
+
+a {
+    color: inherit;
+    font-weight: 700;
+}
+
+.header-text {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+section {
+    padding: 60px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    align-items: center;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+    width: 100%;
+
+}
+
+
+.hero-texts {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+button {
+    background-color: var(--verde);
+    color: var(--CorFundo-Claro);
+    padding: 12px 20px;
+    font-size: 18px;
+    font-family: inherit;
+    border: none;
+    border-radius: var(--border-radius);
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease
+}
+
+button:hover {
+    background-color: var(--verde-escuro);
+}
+
+.cards {
+
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+
+.card {
+    background-color: var(--texto);
+    color: var(--CorFundo);
+    border-radius: var(--border-radius);
+    padding: 16px 32px;
+}
+
+#beneficios,
+#download {
+    background-color: var(--CorFundo-Claro);
+
+}
+
+.figures {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+figure {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    max-width: 300px;
+    text-align: center;
+}
+
+figure img {
+    border-radius: 50%;
+}
